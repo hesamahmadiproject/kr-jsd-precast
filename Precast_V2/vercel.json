@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/","destination":"/api/app"}],"functions":{"api/app.py":{"includeFiles":"api/**","maxDuration":60}}}
